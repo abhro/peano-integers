@@ -1,4 +1,6 @@
 {-# LANGUAGE NoImplicitPrelude #-}
+
+module PeanoInts where
 -- Implementation of all Integers, not just natural numbers via the Peano axioms
 -- Names in this file may clash with the defaults/built-ins in Haskell libraries,
 -- but this file is for taking notes and doing homework and not use as a library
